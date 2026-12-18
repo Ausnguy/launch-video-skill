@@ -1,0 +1,13 @@
+node_modules/
+out/
+work/
+public/screens/
+__pycache__/
+# Library sound files may not be redistributed (Sonniss, Mixkit licenses): never commit audio
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.aif
+*.aiff
+.env
