@@ -15,7 +15,7 @@ because one of those versions failed without it. The aim is the same quality in 
 
 **As a plugin (recommended; teammates get updates):**
 ```
-claude plugin marketplace add <github-user>/launch-video-skill
+claude plugin marketplace add Ausnguy/launch-video-skill
 claude plugin install launch-video@launch-video-skills
 ```
 **As a personal skill:** copy `plugins/launch-video/skills/launch-video` into `~/.claude/skills/`.
